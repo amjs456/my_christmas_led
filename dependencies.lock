@@ -1,0 +1,32 @@
+dependencies:
+  espressif/led_strip:
+    component_hash: 027f68f2b57b0dca1d68dff6cc1139d9093825aa808c2bc3ca42bb2ce530fce9
+    dependencies:
+    - name: idf
+      require: private
+      version: '>=5.2'
+    source:
+      registry_url: https://components.espressif.com/
+      type: service
+    version: 3.1.1
+  idf:
+    source:
+      type: idf
+    version: 6.3.0
+  my_ws2812:
+    component_hash: 7229c335e4eac9ad699134380e671024155af65c3232e707cadcbd6839a7e6d8
+    dependencies:
+    - name: idf
+      version: '>=4.1.0'
+    - name: espressif/led_strip
+      version: ^3.1.1
+    source:
+      git: https://github.com/amjs456/my_ws2812.git
+      path: .
+      type: git
+    version: 286c7d89c764d886a35b743156481834214849e3
+direct_dependencies:
+- my_ws2812
+manifest_hash: 2837bb7eab5eb44c8e3706f46eeb939bff1f351bc952e792f1402d8faf78ff15
+target: esp32
+version: 3.0.0

@@ -1,0 +1,4 @@
+dependencies:
+  my_ws2812:
+    git: https://github.com/amjs456/my_ws2812.git
+    path: .
